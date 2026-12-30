@@ -1,0 +1,9 @@
+department,overtime,employees,exits,exit_pct
+Operations,No,181,14,7.73
+Operations,Yes,117,21,17.95
+Product,No,180,14,7.78
+Product,Yes,109,25,22.94
+Sales,No,205,17,8.29
+Sales,Yes,104,22,21.15
+Support,No,194,19,9.79
+Support,Yes,110,16,14.55
